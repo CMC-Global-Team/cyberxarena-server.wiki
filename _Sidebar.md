@@ -115,7 +115,7 @@
 **Phạm Thắng**
 
 ### 📧 Contact
-- **Email**: [phamthangph13@gmail.com](mailto:phamthangph13@gmail.com)
+- **Email**: [winnieph13@gmail.com](mailto:winnieph13@gmail.com)
 - **GitHub**: [CyberX Arena Repository](https://github.com/your-repo)
 - **Issues**: [GitHub Issues](https://github.com/your-repo/issues)
 
