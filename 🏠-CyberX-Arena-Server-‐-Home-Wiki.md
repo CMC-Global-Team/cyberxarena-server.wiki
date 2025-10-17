@@ -285,7 +285,7 @@ We welcome contributions! Please see our [Development Guide](./06-development-gu
 | Contact Method | Information |
 |----------------|-------------|
 | 👨‍💻 **Developer** | Phạm Thắng |
-| 📧 **Email** | phamthangph13@gmail.com |
+| 📧 **Email** | winnieph13@gmail.com |
 | 🐙 **GitHub** | [CyberX Arena Repository](https://github.com/your-repo) |
 | 📚 **Documentation** | [Wiki Documentation](./README.md) |
 | 🐛 **Issues** | [GitHub Issues](https://github.com/your-repo/issues) |
