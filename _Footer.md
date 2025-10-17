@@ -14,7 +14,7 @@
 
 | Platform | Link | Description |
 |----------|------|-------------|
-| 📧 **Email** | [phamthangph13@gmail.com](mailto:phamthangph13@gmail.com) | Direct contact |
+| 📧 **Email** | [winnieph13@gmail.com](mailto:phamthangph13@gmail.com) | Direct contact |
 | 🐙 **GitHub** | [CyberX Arena Repository](https://github.com/your-repo) | Source code & issues |
 | 📚 **Documentation** | [Wiki Documentation](./README.md) | Complete guide |
 | 🐛 **Bug Reports** | [GitHub Issues](https://github.com/your-repo/issues) | Report issues |
@@ -39,7 +39,7 @@
 
 | Metric | Value |
 |--------|-------|
-| 📅 **Started** | January 2024 |
+| 📅 **Started** | January 2025 |
 | 🏗️ **Architecture** | Clean Architecture |
 | 🚀 **Deployment** | Vercel + Railway |
 | 📊 **Uptime** | 99.9% |
